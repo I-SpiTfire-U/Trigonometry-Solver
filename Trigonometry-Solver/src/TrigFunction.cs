@@ -1,8 +1,10 @@
+using System;
+
 namespace Trigonometry_Solver;
 
-public enum TrigFunction : byte
+public enum TrigFunction : Byte
 {
-    Sine = 0,
-    Cosine = 1,
-    Tangent = 2
+  Sine = 0,
+  Cosine = 1,
+  Tangent = 2
 }
